@@ -1,6 +1,6 @@
 # Diagrams
 
-## D1. Use Case Diagram
+> D1. Use Case Diagram
 
 <a href="https://github.com/alihaluk/Fall2017Swe573/wiki/Binged_user_usecase.jpg" rel="use case">![Plan](https://github.com/alihaluk/Fall2017Swe573/wiki/Binged_user_usecase.jpg)</a>
 
