@@ -5,6 +5,11 @@ The App has 5 main pages:
 1. **Watchlist**: lists added tv-shows for to be watched in the future
 1. **Profile**: account settings for trakt.tv & twitter APIs
 
+There will be a favorite selection page in first login in order to create base data for recommendation.
+
+There will be special comment page about the each episode fed by Twitter API filtered by customized hashtags.
+
+
 
 # Diagrams
 
