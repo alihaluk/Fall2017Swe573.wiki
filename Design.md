@@ -4,14 +4,14 @@
 
 <a href="https://github.com/alihaluk/Fall2017Swe573/wiki/Binged_user_usecase.jpg" rel="use case">![Plan](https://github.com/alihaluk/Fall2017Swe573/wiki/Binged_user_usecase.jpg)</a>
 
-## D2. Sequence Diagram for Set Tv-Show Watched
+> D2. Sequence Diagram for Set Tv-Show Watched
 
 <a href="https://github.com/alihaluk/Fall2017Swe573/wiki/binged_setWatched_sequence.jpg" rel="set watched sequence diagram">![Plan](https://github.com/alihaluk/Fall2017Swe573/wiki/binged_setWatched_sequence.jpg)</a>
 
-## D3. Sequence Diagram for Make Comment
+> D3. Sequence Diagram for Make Comment
 
 <a href="https://github.com/alihaluk/Fall2017Swe573/wiki/binged_makeComment_sequence.jpg" rel="make comment sequence diagram">![Plan](https://github.com/alihaluk/Fall2017Swe573/wiki/binged_makeComment_sequence.jpg)</a>
 
-## D4. Sequence Diagram for Set Favorite TV-Shows
+> D4. Sequence Diagram for Set Favorite TV-Shows
 
 <a href="https://github.com/alihaluk/Fall2017Swe573/wiki/binged_setFavorite_activity.jpg" rel="set favorite sequence diagram">![Plan](https://github.com/alihaluk/Fall2017Swe573/wiki/binged_setFavorite_activity.jpg)</a>
