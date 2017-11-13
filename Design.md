@@ -1,9 +1,9 @@
 The App has 5 main pages:
-1. Shows
-1. Explore
-1. Upcoming
-1. Watchlist
-1. Profile
+1. Shows: tracked tv-shows will be listed here.
+1. Explore: trending & popular tv-shows based on user recommendation
+1. Upcoming: upcoming air times for tracked tv-shows
+1. Watchlist: lists added tv-shows for to be watched in the future
+1. Profile: account settings for trakt.tv & twitter APIs
 
 
 # Diagrams
