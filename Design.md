@@ -1,3 +1,11 @@
+The App has 5 main pages:
+1. Shows
+1. Explore
+1. Upcoming
+1. Watchlist
+1. Profile
+
+
 # Diagrams
 
 > D1. Use Case Diagram
